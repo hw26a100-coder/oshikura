@@ -1,0 +1,6 @@
+{
+  "name": "おしくらまんじゅう太陽創造",
+  "description": "おしくらまんじゅうで体を押し合い、摩擦と熱を極限まで高めて最終的に核融合を起こし、太陽を創造する壮大なフィジカル・シミュレーションゲーム。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
